@@ -1672,3 +1672,11 @@ Rules for a new form: own table with a `notice_version` and UTC timestamp, DPDP 
 - New `#roots-and-horizons` section (cover + PDF + `DigitalDocument` JSON-LD) between Member Organisations and Friends of U-CAN; Friends switched to plain `.sec` so backgrounds alternate. Copy is verbatim from the booklet's Foreword. The user asked for it here even though the content PDF had moved Roots and Horizons to Impact.
 - Live copy = one `edit_file` on `pages/our-members.html` (same reason as §35: never full-overwrite live pages while §29 is unpublished). On the live site the files are in the media library (`/wp-content/uploads/2026/11/Roots-and-Horizons-cover.webp`, attachment 17; `...Roots-and-Horizons-U-CAN-Members-in-Focus.pdf`, attachment 18), and the live section carries its CSS and JSON-LD inline beside it. The repo uses `assets/` paths and merges the JSON-LD into the page graph. Reconcile on the next full theme publish.
 - Files reached WordPress via a temporary Vercel automation-bypass secret on the branch preview, revoked straight after (same method as §35).
+
+## 39. RFC + Urban Reforms Initiative rebuild (Dec 2026) - built in repo, NOT published
+
+Per the client's `Website Changes` PDFs. **Awaiting the user's confirmation; nothing is on the live site.**
+- `rfc.html`: new canonical `/enabling-collaboration-indias-urban-ecosystem/`, new title/description/H1 (title ~74 and description ~163 chars, over the doc's own 60/160 limits; used verbatim), sections per the doc, Toolkit + Phase I `CreativeWork` nodes, Praja/eGov `Organization` nodes, related-links row. The doc has no FAQ, so no FAQPage.
+- `urban-reforms-collective.html`: canonical `/urban-reforms-initiative/`, new title/description, 2-paragraph intro, new sections (why reform, why policy, how it works, four clusters, expertise bar chart from the doc's survey numbers), 5 new FAQs (15 total, FAQPage regenerated), new closing CTA. H1 unchanged (doc gives none). Old FAQ answers still say "URC".
+- Not done: nav/footer rename to "Urban Reforms Initiative"; 301s from `/requests-for-collaboration/` and `/urban-reforms-collective/`.
+- At publish time edit the live theme surgically (section 35 rule); do not overwrite live pages from the repo while section 29 is unpublished.
