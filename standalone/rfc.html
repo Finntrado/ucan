@@ -978,7 +978,63 @@ main ol:not([class])>li::marker{color:var(--teal,#1F8F7B);font-weight:700}
 .qcard figcaption b{display:block;font-family:var(--display);font-weight:800;color:var(--ink);font-size:15px}
 .hero-lede a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px){.qgrid{grid-template-columns:1fr}}
-</style></head>
+</style><style data-ucan="rfcv2">/* RFC layout pass: one rhythm, one radius, balanced columns */
+:root{--r:10px}
+.sec{padding-block:clamp(56px,7vw,88px)}
+.aim,.qcard,.pq,.stripq,.fw,.tk-cover,.sysband .sb-l,.rel li a{border-radius:var(--r,10px)}
+.fw{overflow:hidden}
+/* hero: headline, value proposition and CTAs stay above the fold; the second paragraph moves beside them */
+.hero-in.hgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);column-gap:clamp(32px,5vw,80px);align-items:start}
+.hero-in.hgrid>.crumb,.hero-in.hgrid>.hero-tag,.hero-in.hgrid>h1{grid-column:1/-1}
+main .hero .hero-in.hgrid>h1{max-width:none;font-size:clamp(32px,3.7vw,52px)!important;line-height:1.1!important}
+.hero-in.hgrid .hero-lede{max-width:62ch}
+.hero-main{min-width:0}
+.hero-res{min-width:0;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);padding:clamp(22px,2.6vw,32px);border-radius:var(--r,10px)}
+.hero-res .res-k{margin:0 0 12px;font-family:var(--display);font-weight:800;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.hero-res .hero-lede{margin:0;font-size:clamp(15.5px,1.4vw,17px);line-height:1.65}
+/* two-part section headers: title left, lead right, so neither side is stranded */
+.sec-head>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(32px,5vw,72px);row-gap:12px;align-items:end;max-width:none}
+.sec-head>div>.kicker{grid-column:1/-1;margin:0}
+.sec-head>div>h2{grid-column:1;margin:0;max-width:18ch}
+.sec-head>div>.lead{grid-column:2;margin:0;max-width:68ch}
+.sec-head>div>h2:last-child{grid-column:1/-1;max-width:none}
+.lede2{max-width:none;display:flex;align-items:center;gap:16px}
+.lede2::after{content:"";flex:1;height:1px;background:var(--line)}
+.body p,.lead,.aim p{max-width:68ch}
+/* cards: equal height, equal padding */
+.cl,.g2,.aims,.qgrid{align-items:stretch}
+.aim{height:100%;display:flex;flex-direction:column}
+.aim.icard .ihead{margin-bottom:14px}
+.g2 .aim{border-top:3px solid var(--teal)}
+.g2 .aim .n{display:block;margin:0 0 10px;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.2vw,40px);line-height:1;letter-spacing:-.02em;color:var(--teal-text)}
+.aims .aim .n{display:inline-block;align-self:flex-start;margin:0 0 12px;padding:5px 11px;border:1px solid var(--line);background:var(--paper-alt);font-family:var(--display);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-text);border-radius:999px}
+.aims .aim .n+h3{font-size:clamp(22px,2.2vw,26px)}
+/* systemic: closing statement + pull-quote are the same height and weight */
+.sysband{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2.2vw,26px);align-items:stretch;margin-top:clamp(30px,4vw,48px)}
+.sysband>*{min-width:0}
+.sysband .sb-l{display:flex;align-items:center;padding:clamp(26px,3.2vw,44px);border:1px solid var(--line);border-left:4px solid var(--teal);background:#fff}
+.sysband .sb-l p{margin:0;max-width:none;font-family:var(--display);font-weight:600;font-size:clamp(19px,2vw,24px);line-height:1.45;color:var(--ink)}
+.sysband .pq{display:flex;align-items:center;margin:0}
+.sysband .pq p{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(22px,2.6vw,32px);line-height:1.25;color:#fff}
+/* voices: one featured quote, three supporting */
+.qgrid{grid-template-columns:repeat(3,1fr)}
+.qgrid .qfeat{grid-column:1/-1;background:var(--teal-deep);border-color:var(--teal-deep);border-left-color:var(--lime);padding:clamp(28px,3.6vw,52px)}
+.qgrid .qfeat blockquote p{color:#fff;font-weight:600;font-size:clamp(20px,2.3vw,28px);line-height:1.45;max-width:60ch}
+.qgrid .qfeat figcaption{color:#DCEAE6}
+.qgrid .qfeat figcaption b{color:var(--lime)}
+/* framework + toolkit: both columns carry weight and centre on each other */
+#framework .split,#toolkit .split{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.fw{display:block;margin:0}
+.fw img{display:block;width:100%;height:auto}
+.tk-cover{display:grid;place-items:center;background:var(--paper-alt);border:1px solid var(--line);padding:clamp(24px,3.4vw,48px);box-shadow:none}
+.tk-cover img{width:100%;max-width:300px;height:auto;border-radius:6px;box-shadow:0 18px 40px -18px rgba(14,83,72,.5)}
+.stripq{display:flex;gap:18px;align-items:baseline}
+.rel ul{gap:10px}
+@media(max-width:1000px){.hero-in.hgrid{grid-template-columns:1fr;row-gap:24px}.qgrid{grid-template-columns:repeat(2,1fr)}.qgrid .qfeat{grid-column:1/-1}}
+@media(max-width:900px){.sec-head>div{grid-template-columns:1fr}.sec-head>div>h2,.sec-head>div>.lead{grid-column:1;max-width:none}.sec-head>div>h2{max-width:22ch}.sysband,#framework .split,#toolkit .split{grid-template-columns:1fr}.lede2{display:block}.lede2::after{display:none}}
+@media(max-width:700px){.qgrid{grid-template-columns:1fr}.stripq{display:block}}
+</style>
+</head>
 <body>
 
 <a class="skip" href="#main">Skip to main content</a>
@@ -999,18 +1055,23 @@ main ol:not([class])>li::marker{color:var(--teal,#1F8F7B);font-weight:700}
 
 <!-- HERO -->
 <section class="hero" aria-labelledby="h1">
-  <div class="hero-in">
+  <div class="hero-in hgrid">
     <nav class="crumb" aria-label="Breadcrumb">
       <a href="/">Home</a><span aria-hidden="true">/</span><span>Request for Collaboration</span>
     </nav>
     <p class="hero-tag">A U-CAN Initiative</p>
     <h1 id="h1">Request for Collaboration: Making collaboration a way of working in India's urban ecosystem</h1>
+    <div class="hero-main">
     <p class="hero-lede">The <b>Request for Collaboration (RFC)</b> is a <a href="about">U-CAN</a> programme that supports early-stage collaboration between organisations working in India's cities. Rather than prescribing a model, the RFC creates the conditions for collaboration to emerge, then documents what helps and what gets in the way. Its first phase brought together <a href="https://praja.org/" target="_blank" rel="noopener noreferrer">Praja Foundation</a> and <a href="https://egov.org.in/" target="_blank" rel="noopener noreferrer">eGov Foundation</a> to build a digital platform that connects citizens with their elected representatives.</p>
-    <p class="hero-lede" style="margin-top:14px">The RFC's learnings are now available to the whole sector in two free resources: the Phase I report, <a href="assets/docs/from-parallel-to-together-rfc-phase-1-report-88415045.pdf" target="_blank" rel="noopener noreferrer"><i>From Parallel to Together: Building a Collaboration Practice for India's Urban Ecosystem</i></a>, and the <a href="assets/docs/u-can-collaboration-toolkit-cf30d7b8.pdf" target="_blank" rel="noopener noreferrer">U-CAN Collaboration Toolkit</a>.</p>
     <div class="hero-actions">
       <a class="btn on-photo" href="assets/docs/u-can-collaboration-toolkit-cf30d7b8.pdf" target="_blank" rel="noopener noreferrer">Download the Collaboration Toolkit <span class="ar" aria-hidden="true">→</span></a>
       <a class="btn ghost-photo" href="assets/docs/from-parallel-to-together-rfc-phase-1-report-88415045.pdf" target="_blank" rel="noopener noreferrer">Read the Phase I Report <span class="ar" aria-hidden="true">→</span></a>
     </div>
+    </div>
+    <aside class="hero-res" aria-label="Free resources">
+    <p class="res-k">Free resources</p>
+    <p class="hero-lede">The RFC's learnings are now available to the whole sector in two free resources: the Phase I report, <a href="assets/docs/from-parallel-to-together-rfc-phase-1-report-88415045.pdf" target="_blank" rel="noopener noreferrer"><i>From Parallel to Together: Building a Collaboration Practice for India's Urban Ecosystem</i></a>, and the <a href="assets/docs/u-can-collaboration-toolkit-cf30d7b8.pdf" target="_blank" rel="noopener noreferrer">U-CAN Collaboration Toolkit</a>.</p>
+    </aside>
   </div>
 </section>
 
@@ -1029,8 +1090,8 @@ main ol:not([class])>li::marker{color:var(--teal,#1F8F7B);font-weight:700}
       <article class="aim icard rv d1"><div class="ihead"><span class="icb"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="8" r="2"/><circle cx="8" cy="18" r="2"/><circle cx="17" cy="17" r="2"/></svg></span><h3>Scattered strengths</h3></div><p>Research, technology, community trust and access to policymakers rarely sit in one organisation. For example, one organisation holds the ward-level data, another the trust of residents, and a third the ear of the municipal commissioner. So most efforts run in parallel.</p></article>
       <article class="aim icard rv d2"><div class="ihead"><span class="icb"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21V11"/><path d="M12 11 5 4"/><path d="M12 11l7-7"/><path d="M5 4v4M5 4h4M19 4v4M19 4h-4"/></svg></span><h3>Fragmented asks</h3></div><p>Government hears many competing recommendations instead of one clear, evidence-backed ask. For example, a city can receive separate flood plans from researchers, NGOs and consultants, each pulling in a different direction.</p></article>
     </div>
-    <div class="split" style="margin-top:clamp(30px,4vw,48px);align-items:center">
-      <div class="body rv in">
+    <div class="sysband">
+      <div class="sb-l rv in">
         <p>The result is duplicated efforts and government engagement, partial solutions and hard-won expertise that goes under-used.</p>
       </div>
       <div class="pq rv d1 in"><p>No single organisation can solve urban problems alone.</p></div>
@@ -1106,7 +1167,7 @@ main ol:not([class])>li::marker{color:var(--teal,#1F8F7B);font-weight:700}
       </div>
     </div>
     <div class="qgrid">
-      <figure class="qcard rv"><blockquote><p>&ldquo;RFC strengthened the confidence and ownership in my team to engage more deeply with the questions themselves. My role was to help frame the problem, and trust them to work towards the solution.&rdquo;</p></blockquote><figcaption><b>Milind Mhaske</b>CEO, Praja Foundation</figcaption></figure>
+      <figure class="qcard qfeat rv"><blockquote><p>&ldquo;RFC strengthened the confidence and ownership in my team to engage more deeply with the questions themselves. My role was to help frame the problem, and trust them to work towards the solution.&rdquo;</p></blockquote><figcaption><b>Milind Mhaske</b>CEO, Praja Foundation</figcaption></figure>
       <figure class="qcard rv d1"><blockquote><p>&ldquo;What we did deliberately was step back and let the teams work together. They could ask questions and let the idea emerge.&rdquo;</p></blockquote><figcaption><b>Gautham Ravichander</b>Director – Policy and Advocacy, eGov Foundation</figcaption></figure>
       <figure class="qcard rv"><blockquote><p>&ldquo;Without Praja, we wouldn't have arrived at this product concept at all. Moreover, this project changed my perception of elected representatives and how they engage with the people.&rdquo;</p></blockquote><figcaption><b>Sudesh Adeppa</b>eGov Foundation</figcaption></figure>
       <figure class="qcard rv d1"><blockquote><p>&ldquo;Without eGov's technical expertise, it would have been difficult for us to build something like this. Understanding e-governance from their perspective helped us step out of our silos and listen to another way of thinking.&rdquo;</p></blockquote><figcaption><b>Pratiksha Deolekar</b>Praja Foundation</figcaption></figure>
