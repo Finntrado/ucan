@@ -1680,3 +1680,12 @@ Per the client's `Website Changes` PDFs. **Awaiting the user's confirmation; not
 - `urban-reforms-collective.html`: canonical `/urban-reforms-initiative/`, new title/description, 2-paragraph intro, new sections (why reform, why policy, how it works, four clusters, expertise bar chart from the doc's survey numbers), 5 new FAQs (15 total, FAQPage regenerated), new closing CTA. H1 unchanged (doc gives none). Old FAQ answers still say "URC".
 - Not done: nav/footer rename to "Urban Reforms Initiative"; 301s from `/requests-for-collaboration/` and `/urban-reforms-collective/`.
 - At publish time edit the live theme surgically (section 35 rule); do not overwrite live pages from the repo while section 29 is unpublished.
+
+## 40. Glossary page, layout passes, text cleanup (Dec 2026) - built in repo, NOT published
+
+- **Preview host is now `https://u-can-ten.vercel.app`** (the old `u-can-puce` project was deleted; re-created as project `u-can`, root `standalone`; `vercel.json` noindexes every `*.vercel.app`). Redeploy after a push with `create_deployment` + `withLatestCommit`.
+- `rfc.html` and `urban-reforms-collective.html` got a layout pass (injected `rfcv2` / `urcv2` style blocks) and the RFC quotes carry Our People portraits (Milind Mhaske, Gautham Ravichander; Sudesh Adeppa and Pratiksha Deolekar are initials, no photos exist).
+- **`~` and double spaces removed** from visible text on every page (URC stat `~70%` -> `70%`; 4 double spaces). The `#:~:text=` in `newsletter-july-2024.html` is a URL fragment inside an href and was left alone on purpose.
+- **`urban-governance-glossary.html`**: 66 terms, 20 letters, copy from the client's spec with British spellings applied (organisation, neighbourhood, marginalised, programme, ageing...). Canonical `/urban-governance-glossary/`, 58-char title, `DefinedTermSet` JSON-LD with every term (`#ulb`, `#74th-amendment`, `#urban-governance` as specified), `ImageObject` for the diagram, `<dl>` per letter, sticky A-Z bar. Diagram `assets/img/urban-governance-tiers-diagram.svg` (facts only from the glossary), OG card `assets/img/og-glossary.jpg`.
+- Kept verbatim and worth a human look: the term "Municipality (Own-Source Revenue)" (name does not match its definition; probably "Own-Source Revenue (Municipal)"), and the numeric terms filed under S and T.
+- The glossary is not in the nav/footer and not in `wp-theme/ucan/pages/`; the WP mirror was not regenerated. Sticky A-Z offsets (93/81/71px) equal the header heights; re-check if the header changes.

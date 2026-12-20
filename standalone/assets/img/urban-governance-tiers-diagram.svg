@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 830" width="600" height="830" role="img" aria-labelledby="t d" font-family="'Public Sans', Arial, Helvetica, sans-serif">
+  <title id="t">How an Indian city is governed</title>
+  <desc id="d">A five-tier diagram. The Central Government (Ministry of Housing and Urban Affairs, AMRUT, Smart Cities Mission, Finance Commission) shares tax revenue and grants with State Governments. States pass intergovernmental transfers to Urban Local Bodies: Municipal Corporations (Nagar Nigam), Municipal Councils (Nagar Palika) and Nagar Panchayats, which have constitutional status under the 74th Amendment (1992) and 18 functions in the 12th Schedule. Ward Committees bring decisions closer to neighbourhoods in cities of over 3 lakh people. Residents, civil society and the private sector take part through participatory budgeting, grievance redressal and open data.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#0E5348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="600" height="830" fill="#FBFAF6"/>
+
+  <rect x="20" y="20" width="560" height="120" rx="10" fill="#0E5348"/>
+  <text x="40" y="58" font-size="26" font-weight="800" fill="#FFFFFF">Central Government</text>
+  <text x="40" y="88" font-size="17" fill="#CDDE71">Ministry of Housing and Urban Affairs (MoHUA)</text>
+  <text x="40" y="116" font-size="17" fill="#FFFFFF">AMRUT · Smart Cities Mission · Finance Commission</text>
+
+  <path d="M110 140 V178" stroke="#0E5348" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="130" y="165" font-size="16" font-weight="600" fill="#177A69">Tax-revenue shares and grants</text>
+
+  <rect x="20" y="186" width="560" height="100" rx="10" fill="#177A69"/>
+  <text x="40" y="224" font-size="26" font-weight="800" fill="#FFFFFF">State Governments</text>
+  <text x="40" y="258" font-size="17" fill="#FFFFFF">Notify statutory towns · State Finance Commission</text>
+
+  <path d="M110 286 V324" stroke="#0E5348" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="130" y="311" font-size="16" font-weight="600" fill="#177A69">Intergovernmental transfers</text>
+
+  <rect x="20" y="332" width="560" height="200" rx="10" fill="#E9F5F2" stroke="#1F8F7B" stroke-width="2"/>
+  <text x="40" y="368" font-size="24" font-weight="800" fill="#0E5348">Urban Local Bodies (ULBs)</text>
+  <text x="40" y="394" font-size="16" fill="#57564F">Constitutional status: 74th Amendment, 1992</text>
+  <rect x="36" y="410" width="168" height="72" rx="8" fill="#FFFFFF" stroke="#DCEAE6" stroke-width="2"/>
+  <text x="120" y="438" font-size="15" font-weight="700" fill="#222120" text-anchor="middle">Municipal</text>
+  <text x="120" y="458" font-size="15" font-weight="700" fill="#222120" text-anchor="middle">Corporation</text>
+  <text x="120" y="475" font-size="12.5" fill="#57564F" text-anchor="middle">(Nagar Nigam)</text>
+  <rect x="216" y="410" width="168" height="72" rx="8" fill="#FFFFFF" stroke="#DCEAE6" stroke-width="2"/>
+  <text x="300" y="438" font-size="15" font-weight="700" fill="#222120" text-anchor="middle">Municipal</text>
+  <text x="300" y="458" font-size="15" font-weight="700" fill="#222120" text-anchor="middle">Council</text>
+  <text x="300" y="475" font-size="12.5" fill="#57564F" text-anchor="middle">(Nagar Palika)</text>
+  <rect x="396" y="410" width="168" height="72" rx="8" fill="#FFFFFF" stroke="#DCEAE6" stroke-width="2"/>
+  <text x="480" y="448" font-size="15" font-weight="700" fill="#222120" text-anchor="middle">Nagar</text>
+  <text x="480" y="468" font-size="15" font-weight="700" fill="#222120" text-anchor="middle">Panchayat</text>
+  <text x="40" y="512" font-size="16" font-weight="600" fill="#0E5348">18 municipal functions in the 12th Schedule</text>
+
+  <path d="M110 532 V570" stroke="#0E5348" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <rect x="20" y="578" width="560" height="96" rx="10" fill="#FFFFFF" stroke="#1F8F7B" stroke-width="2"/>
+  <text x="40" y="612" font-size="22" font-weight="800" fill="#0E5348">Ward Committees</text>
+  <text x="40" y="638" font-size="15" fill="#57564F">Cities with over 3 lakh people: elected councillors</text>
+  <text x="40" y="658" font-size="15" fill="#57564F">and local stakeholders bring decisions closer to neighbourhoods</text>
+
+  <path d="M110 674 V712" stroke="#0E5348" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <rect x="20" y="720" width="560" height="90" rx="10" fill="#222120"/>
+  <text x="40" y="752" font-size="21" font-weight="800" fill="#FFFFFF">Residents, civil society and the private sector</text>
+  <text x="40" y="784" font-size="15" fill="#CDDE71">Participatory budgeting · Grievance redressal · Open data</text>
+</svg>
