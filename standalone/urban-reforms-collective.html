@@ -999,7 +999,58 @@ main ol:not([class])>li::marker{color:var(--teal,#1F8F7B);font-weight:700}
 .bars b{font-family:var(--display);font-weight:800;color:var(--teal-text);text-align:right}
 @media(max-width:900px){.flow{grid-template-columns:1fr}}
 @media(max-width:420px){.bars li{grid-template-columns:minmax(0,1fr) 26px;row-gap:4px}.bars .bt{grid-column:1/-1;grid-row:2}.bars b{grid-row:1;grid-column:2}}
-</style></head>
+</style><style data-ucan="urcv2">/* URC layout pass: same rhythm, radius and balance rules as the RFC page */
+:root{--r:10px}
+.sec{padding-block:clamp(56px,7vw,88px)}
+.aim,.pq,.stripq,.flowc,.bfig,.numcard,.coordfig,.rel li a{border-radius:var(--r,10px)}
+.hero-in.hgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);column-gap:clamp(32px,5vw,80px);align-items:start}
+.hero-in.hgrid>.crumb,.hero-in.hgrid>.hero-tag,.hero-in.hgrid>h1{grid-column:1/-1}
+main .hero .hero-in.hgrid>h1{max-width:none;font-size:clamp(32px,3.7vw,52px)!important;line-height:1.1!important}
+.hero-in.hgrid .hero-lede{max-width:62ch}
+.hero-main{min-width:0}
+.hero-res{min-width:0;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);padding:clamp(22px,2.6vw,32px);border-radius:var(--r,10px)}
+.hero-res .res-k{margin:0 0 12px;font-family:var(--display);font-weight:800;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.hero-res .hero-lede{margin:0;font-size:clamp(15.5px,1.4vw,17px);line-height:1.65}
+.sec-head>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(32px,5vw,72px);row-gap:12px;align-items:end;max-width:none}
+.sec-head>div>.kicker{grid-column:1/-1;margin:0}
+.sec-head>div>h2{grid-column:1;margin:0;max-width:18ch}
+.sec-head>div>.lead{grid-column:2;margin:0;max-width:68ch}
+.sec-head>div>h2:last-child{grid-column:1/-1;max-width:none}
+.lede2{max-width:none;display:flex;align-items:center;gap:16px}
+.lede2::after{content:"";flex:1;height:1px;background:var(--line)}
+.body p,.lead,.aim p{max-width:68ch}
+.cl,.g2,.aims,.flow,.split{align-items:stretch}
+.aim{height:100%;display:flex;flex-direction:column}
+.aim.icard .ihead{margin-bottom:14px}
+.g2 .aim{border-top:3px solid var(--teal)}
+.g2 .aim .n{display:block;margin:0 0 10px;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.2vw,40px);line-height:1;letter-spacing:-.02em;color:var(--teal-text)}
+.aims .aim .n{display:inline-block;align-self:flex-start;margin:0 0 12px;padding:5px 11px;border:1px solid var(--line);background:var(--paper-alt);font-family:var(--display);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-text);border-radius:999px}
+.aims .aim .n+h3{font-size:clamp(22px,2.2vw,26px)}
+/* context + stats and expertise + chart: the copy gets display weight so it matches the tall panel beside it */
+#why-reform .split,#expertise .split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:stretch}
+#why-reform .split>.body,#expertise .split>.body{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(24px,3vw,40px);border:1px solid var(--line);border-left:4px solid var(--teal);background:#fff;border-radius:var(--r,10px)}
+#why-reform .split>.body p,#expertise .split>.body p{margin:0;max-width:none;font-size:clamp(16.5px,1.5vw,18.5px);line-height:1.7;color:var(--ink)}
+#why-reform .numcard{margin:0;display:flex;align-items:center}
+.stat3{width:100%}
+#why-reform .stat3 li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;column-gap:18px;row-gap:2px;padding-block:14px}
+#why-reform .stat3 li::before{grid-column:1/-1}
+#why-reform .stat3 li b{font-size:clamp(30px,3.4vw,44px)}
+#why-reform .stat3 li span{margin-top:0;font-size:14.5px}
+#why-reform .split>.body p{font-size:clamp(17px,1.65vw,20px)}
+.bfig{margin:0;height:100%}
+#why-reform .split,#expertise .split,#need .split.coord,#mumbai-declaration .split{align-items:stretch!important}
+#need .split.coord>.body{display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,3vw,40px);border:1px solid var(--line);border-left:4px solid var(--teal);background:#fff;border-radius:var(--r,10px)}
+#need .split.coord>.body p{margin:0;max-width:none;font-size:clamp(16.5px,1.5vw,18.5px);line-height:1.7;color:var(--ink)}
+#mumbai-declaration .split>.pq,#mumbai-declaration .split>aside{display:flex;flex-direction:column;justify-content:center}
+.flow{align-items:stretch}
+.flowc{height:100%}
+.stripq{display:flex;gap:18px;align-items:baseline}
+.rel ul{gap:10px}
+@media(max-width:1000px){.hero-in.hgrid{grid-template-columns:1fr;row-gap:24px}}
+@media(max-width:900px){.sec-head>div{grid-template-columns:1fr}.sec-head>div>h2,.sec-head>div>.lead{grid-column:1;max-width:none}.sec-head>div>h2{max-width:22ch}#why-reform .split,#expertise .split{grid-template-columns:1fr}.lede2{display:block}.lede2::after{display:none}}
+@media(max-width:700px){.stripq{display:block}}
+</style>
+</head>
 <body>
 
 <a class="skip" href="#main">Skip to main content</a>
@@ -1020,18 +1071,23 @@ main ol:not([class])>li::marker{color:var(--teal,#1F8F7B);font-weight:700}
 
 <!-- HERO -->
 <section class="hero" aria-labelledby="h1">
-  <div class="hero-in">
+  <div class="hero-in hgrid">
     <nav class="crumb" aria-label="Breadcrumb">
       <a href="/">Home</a><span aria-hidden="true">/</span><span>Urban Reforms Initiative</span>
     </nav>
     <p class="hero-tag">A U-CAN Initiative</p>
     <h1 id="h1">Championing a Collective Reform Agenda for India's Cities</h1>
+    <div class="hero-main">
     <p class="hero-lede">The <b>Urban Reforms Initiative</b> is a pan-India coalition of urban organisations working together on policy reform for Indian cities. Convened by the Urban Collective Action Network (U-CAN), which acts as its backbone organisation, the Reforms Initiative brings together more than 20 civil society organisations, research institutions and practitioners to shape, advance and champion systemic urban governance reform.</p>
-    <p class="hero-lede" style="margin-top:14px">The Reforms Initiative was launched in Mumbai on 1 June 2026 with the signing of the Mumbai Declaration, marking 33 years of the 74th Constitutional Amendment, the law that gave India's urban local bodies their constitutional status. Its purpose is simple: when government hears the same, evidence-backed ask from many credible organisations, it is far more likely to act than when it hears competing asks from separate ones.</p>
     <div class="hero-actions">
       <a class="btn on-photo" href="#faq">Read the FAQs <span class="ar" aria-hidden="true">→</span></a>
       <a class="btn ghost-photo" href="#involved">Get involved</a>
     </div>
+    </div>
+    <aside class="hero-res" aria-label="The launch">
+    <p class="res-k">The launch</p>
+    <p class="hero-lede">The Reforms Initiative was launched in Mumbai on 1 June 2026 with the signing of the Mumbai Declaration, marking 33 years of the 74th Constitutional Amendment, the law that gave India's urban local bodies their constitutional status. Its purpose is simple: when government hears the same, evidence-backed ask from many credible organisations, it is far more likely to act than when it hears competing asks from separate ones.</p>
+    </aside>
   </div>
 </section>
 
