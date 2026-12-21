@@ -1689,3 +1689,11 @@ Per the client's `Website Changes` PDFs. **Awaiting the user's confirmation; not
 - **`urban-governance-glossary.html`**: 66 terms, 20 letters, copy from the client's spec with British spellings applied (organisation, neighbourhood, marginalised, programme, ageing...). Canonical `/urban-governance-glossary/`, 58-char title, `DefinedTermSet` JSON-LD with every term (`#ulb`, `#74th-amendment`, `#urban-governance` as specified), `ImageObject` for the diagram, `<dl>` per letter, sticky A-Z bar. Diagram `assets/img/urban-governance-tiers-diagram.svg` (facts only from the glossary), OG card `assets/img/og-glossary.jpg`.
 - Kept verbatim and worth a human look: the term "Municipality (Own-Source Revenue)" (name does not match its definition; probably "Own-Source Revenue (Municipal)"), and the numeric terms filed under S and T.
 - The glossary is not in the nav/footer and not in `wp-theme/ucan/pages/`; the WP mirror was not regenerated. Sticky A-Z offsets (93/81/71px) equal the header heights; re-check if the header changes.
+
+## 41. Urban Reforms Initiative edit round (Dec 2026) - built in repo, NOT published
+
+- Older kept copy renamed Urban Reforms Collective / URC -> Urban Reforms Initiative / URI on `urban-reforms-collective.html` (body, FAQ HTML + FAQPage JSON-LD, gallery alt text). **Deliberately not renamed:** shared nav + footer links (still "Urban Reforms Collective (URC)", generated chrome) and the Organization `alternateName` list (keeps the old name as an alias for search).
+- "How the Reforms Initiative works": The Shift is now a lime-kicker teal-deep arrow (clip-path chevron) pointing left to right; it turns into a down arrow under 1020px.
+- "Expertise across the collective": the bar chart is a bubble chart (size = sqrt of member count, shade tiers) below a two-column text card, plus a teal-deep CTA with the reforms@ button ("We are building a repository of expertise...").
+- "What Members Gain" removed. End CTA is now a full teal-deep band with a headline, an action card and a large lime button; "Related work" sits below it. CSS lives in `<style data-ucan="urcv3">`. The patch script was `patch_uri.py` (scratchpad).
+- The Vercel connector was gone this round, so the preview was not redeployed by hand.
