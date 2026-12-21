@@ -46,7 +46,7 @@ FRIENDS = ['Mahila Housing Trust', 'Indian Institute of Science (IISc)', 'C40 Ci
 
 SECTIONS = [
     ('About U-CAN', ['about', 'our-people', 'our-members', 'impact']),
-    ('Initiatives', ['urban-reforms-collective', 'rfc', 'learning-network', 'fellowship', 'meet-the-fellows',
+    ('Initiatives', ['urban-reforms-initiative', 'rfc', 'learning-network', 'fellowship', 'meet-the-fellows',
                      'fellow-blogs', 'ld-calendar']),
     ('Events', ['city-mixers', 'annual-forum-2025']),
     ('Media', ['newsletter', 'city-champions', 'policy-webinars']),
@@ -83,7 +83,7 @@ def main():
     for title, slugs in SECTIONS[1:]:
         out += ['## ' + title, ''] + [line(s) for s in slugs] + ['']
     out += ['## Contact', '',
-            '- General: connect@urban.org.in', '- Urban Reforms Collective: reforms@urban.org.in',
+            '- General: connect@urban.org.in', '- Urban Reforms Initiative: reforms@urban.org.in',
             '- Data protection (DPDP Act, 2023): privacy@urban.org.in',
             '- LinkedIn: https://www.linkedin.com/company/urban-collective-action-network-u-can/',
             '- YouTube: https://www.youtube.com/@U-CAN24', '']

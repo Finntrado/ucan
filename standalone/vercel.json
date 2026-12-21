@@ -105,5 +105,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/urban-reforms-collective",
+      "destination": "/urban-reforms-initiative",
+      "permanent": true
+    },
+    {
+      "source": "/urban-reforms-collective-championing-a-collective-reform-agenda-for-indias-cities",
+      "destination": "/urban-reforms-initiative",
+      "permanent": true
+    }
   ]
 }
