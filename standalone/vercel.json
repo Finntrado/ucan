@@ -14,7 +14,7 @@
       "headers": [
         {
           "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive, nosnippet"
+          "value": "noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai"
         }
       ]
     },
@@ -116,6 +116,18 @@
       "source": "/urban-reforms-collective-championing-a-collective-reform-agenda-for-indias-cities",
       "destination": "/urban-reforms-initiative",
       "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "/robots-preview.txt"
     }
   ]
 }
