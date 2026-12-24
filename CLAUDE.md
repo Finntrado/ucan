@@ -1706,5 +1706,5 @@ Per the client's `Website Changes` PDFs. **Awaiting the user's confirmation; not
 
 ## 43. Client change list, 24 Dec 2026 (`dropoff` branch) - in repo, NOT published
 
-Done: URI (H2 "Expertise across members", FAQ 6/7/10 copy + FAQ 10 list wrap), RFC (smaller green box, Phase I header top-aligned, duplicate toolkit button removed), Our Members (cities removed from last five descriptions), smaller callout text (`<style data-ucan="textsize">`).
+Done: URI (H2 "Expertise across members", FAQ 6/7/10 copy + FAQ 10 list wrap), RFC (smaller green box, Phase I header top-aligned, duplicate toolkit button removed), Our Members (cities removed from last five descriptions), smaller callout text (`<style data-ucan="textsize">`), then a site-wide pass on 32 pages (`textsize2`: newsletter standfirsts and stat cards, About, Learning Network, Fellowship, Forum).
 Waiting on the user: names for the six quote photos in `dropoff/`, and the new glossary copy (the "tab above" was not in the PDF export). Do not publish the glossary until it is updated.
