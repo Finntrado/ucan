@@ -1703,3 +1703,8 @@ Per the client's `Website Changes` PDFs. **Awaiting the user's confirmation; not
 
 - **Urban Perspectives stays in the menu, mobile sheet and footer** (restored with `add_menu.py` after the user clarified), and the six pages stay on the preview. **Only the "Go deeper / Urban Perspectives" block at the bottom of the initiative pages (and the blog posts) was deleted** (`strip_up.py`); do not re-run `add_related.py`.
 - **"Expertise across the collective"** on `urban-reforms-initiative.html` is now two bubble clusters (Overarching 8 + Sectoral 9 strengths, 17 bubbles, numbers from the booklet graphic), positions transcribed from the booklet and drawn in CSS (`li.bb` absolutely placed in `.xcloud`, `container-type:inline-size`, fonts in `cqw`). The `<ul>` carries `class="xl"` on purpose: `main ul:not([class])>li` forces bullets and block display with `!important`. Builder: `patch_xp.py` (scratchpad).
+
+## 43. Client change list, 24 Dec 2026 (`dropoff` branch) - in repo, NOT published
+
+Done: URI (H2 "Expertise across members", FAQ 6/7/10 copy + FAQ 10 list wrap), RFC (smaller green box, Phase I header top-aligned, duplicate toolkit button removed), Our Members (cities removed from last five descriptions), smaller callout text (`<style data-ucan="textsize">`).
+Waiting on the user: names for the six quote photos in `dropoff/`, and the new glossary copy (the "tab above" was not in the PDF export). Do not publish the glossary until it is updated.
